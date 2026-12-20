@@ -1,4 +1,4 @@
-**GitHub repository:** https://github.com/YOUR-USERNAME/shipfast-week2  <!-- replace with your public repo link -->
+**GitHub repository:** https://github.com/nurjamal05/shipfast-week2  <!-- replace with your public repo link -->
 
 # Week 2 — Python for Data Engineering · ShipFast Logistics
 
